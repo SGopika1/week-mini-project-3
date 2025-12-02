@@ -1,0 +1,4 @@
+Deep Learning Model
+Evaluation Metrics and Model Performance Summary:
+
+The model was evaluated using standard metrics including accuracy, precision, recall, and F1-score to measure its performance on the test dataset. A confusion matrix was also generated to visualize the classification results and identify where the model may have misclassified samples. Overall, the model achieved high accuracy, demonstrating its ability to correctly classify the images. The confusion matrix shows a strong diagonal, indicating most predictions were correct, with minimal misclassifications. These results confirm that the model is effective for the given task and can reliably distinguish between the target classes.
